@@ -23,7 +23,7 @@ Survey of 11 hotels, 6 hospitals, 6 banks, 4 diagnostic centres and 3 shopping m
 * Without the 2 inconsistent records, consumption R2 rose to about 0.9.
 * When consumption is known, Tk 10 per kWh estimates the bill with a median error of about 9% (flagged records excluded).
 * Hospitals had the highest median bill, then shopping malls, diagnostic centres, hotels and banks.
-* 28 of 30 organizations had no energy efficiency improvement plan.
+
 
 ## Limitations
 The sample is small and self-reported, so the findings are exploratory. The models are not accurate enough for budgeting.
