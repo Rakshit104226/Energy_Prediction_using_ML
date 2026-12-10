@@ -29,8 +29,7 @@ Survey of 11 hotels, 6 hospitals, 6 banks, 4 diagnostic centres and 3 shopping m
 The sample is small and self-reported, so the findings are exploratory. The models are not accurate enough for budgeting.
 
 ## How to run
-    pip install pandas numpy matplotlib scikit-learn openpyxl jupyter
-    jupyter notebook energy_prediction.ipynb
+    Using Google Colab
 
 Then choose Run All. You can also upload the notebook and data file to Google Colab.
 
